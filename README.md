@@ -2,14 +2,14 @@
 <h3 align="center">Ingeniero de Datos</h3>
 
 <p align="center">
-  <a href="https://fabio-marulanda-portfolio.vercel.app/">
+  <a href="https://fabio-marulanda.netlify.app/">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=4D7CFE&center=true&vCenter=true&width=600&lines=Del+dato+crudo+al+pipeline+y+a+la+decisi%C3%B3n;ETL+%C2%B7+SQL+%C2%B7+Python+%C2%B7+Microsoft+Fabric+%C2%B7+n8n;Construyo+pipelines+que+mueven+datos+confiables" alt="typing" />
   </a>
 </p>
 
 <p align="center">
   <a href="mailto:fabioandres226481@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
-  <a href="https://fabio-marulanda-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portafolio_en_vivo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="portafolio" /></a>
+  <a href="https://fabio-marulanda.netlify.app/"><img src="https://img.shields.io/badge/Portafolio_en_vivo-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="portafolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=Fabio-data&label=Visitas&color=4D7CFE&style=for-the-badge" alt="visitas" />
 </p>
 
