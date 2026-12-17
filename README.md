@@ -20,7 +20,7 @@
 - 🔧 **Ingeniero de Datos**: pipelines ETL, integraciones vía APIs y automatización de flujos con Python, SQL y n8n.
 - 🏗️ Experiencia con **Microsoft Fabric**: pipelines, dataflows y modelado de datos para reporting corporativo.
 - 📊 Base como **Analista de Datos**: sé qué necesita el negocio y construyo la capa de datos que lo hace posible.
-- 🎓 Estudiando **Ingeniería en Ciencia de Datos** · Certificación **IBM Data Science**.
+- 🎓 Estudiando **Análisis y Desarrollo de Software** en el SENA · Certificación **IBM Data Science**.
 - 🌎 Medellín, Colombia · abierto a nuevas oportunidades.
 - 💬 Pregúntame sobre **ETL, Microsoft Fabric, n8n, web scraping y dashboards**.
 
@@ -28,10 +28,17 @@
 class Fabio:
     rol         = "Ingeniero de Datos"
     base        = "Analista de Datos"
-    stack       = ["Python", "SQL", "Microsoft Fabric", "n8n", "Power BI"]
+    stack       = ["Python", "SQL", "Airflow", "dbt", "Microsoft Fabric", "n8n", "Power BI"]
     enfoque     = "del dato crudo al pipeline y a la decisión"
-    aprendiendo = "dbt y orquestación de pipelines"
+    aprendiendo = "Microsoft Fabric (DP-700)"
 ```
+
+---
+
+### 🚀 Proyectos destacados
+
+- **[Observatorio de datos abiertos](https://github.com/Fabio-data/observatorio-datos-abiertos)**: revisa cada mañana los conjuntos de datos.gov.co y detecta cuáles están atrasados o cambiaron de columnas. Python, DuckDB, dbt y GitHub Actions.
+- **[Modelo de desistimiento de crédito](https://github.com/Fabio-data/Modelo-Desistimiento-de-clientes)**: predice qué clientes abandonan su solicitud de crédito. LightGBM, Streamlit y CI.
 
 ---
 
@@ -49,6 +56,9 @@ class Fabio:
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 **Visualización & BI**
