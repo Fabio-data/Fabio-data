@@ -36,7 +36,8 @@ class Fabio:
 
 ### 🚀 Proyectos destacados
 
-- **[Observatorio de datos abiertos](https://github.com/Fabio-data/observatorio-datos-abiertos)**: revisa cada mañana los conjuntos de datos.gov.co y detecta cuáles están atrasados o cambiaron de columnas. Python, DuckDB, dbt y GitHub Actions.
+- **[Un homicidio, tres cifras](https://github.com/Fabio-data/un-homicidio-tres-cifras)**: concilia los homicidios de Colombia según MinDefensa, Medicina Legal y la Fiscalía, y muestra dónde no cuadran. Airflow, dbt, DuckDB y GitHub Actions.
+- **[Observatorio de datos abiertos](https://github.com/Fabio-data/observatorio-datos-abiertos)**: revisa cada día los conjuntos de datos.gov.co y detecta cuáles están atrasados o cambiaron de columnas. Python, DuckDB, dbt y GitHub Actions.
 - **[Modelo de desistimiento de crédito](https://github.com/Fabio-data/Modelo-Desistimiento-de-clientes)**: predice qué clientes abandonan su solicitud de crédito. LightGBM, Streamlit y CI.
 
 ---
