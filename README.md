@@ -16,18 +16,18 @@
 
 ### 👋 Sobre mí
 
-- 🔧 **Ingeniero de Datos**: pipelines ETL, integraciones vía APIs y automatización de flujos con Python, SQL y n8n.
-- 🏗️ Experiencia con **Microsoft Fabric**: pipelines, dataflows y modelado de datos para reporting corporativo.
+- 🔧 **Ingeniero de Datos**: construyo pipelines con Python, SQL, Airflow, Google Cloud y Microsoft Fabric, y automatizaciones con n8n y Power Automate.
+- 🏗️ En mis **proyectos públicos** uso PySpark, Databricks, dbt y DuckDB con datos abiertos de Colombia.
 - 📊 Base como **Analista de Datos**: sé qué necesita el negocio y construyo la capa de datos que lo hace posible.
 - 🎓 Estudiando **Análisis y Desarrollo de Software** en el SENA · Certificación **IBM Data Science**.
 - 🌎 Medellín, Colombia · abierto a nuevas oportunidades.
-- 💬 Pregúntame sobre **ETL, Microsoft Fabric, n8n, web scraping y dashboards**.
+- 💬 Pregúntame sobre **Airflow, Microsoft Fabric, n8n, web scraping y dashboards**.
 
 ```python
 class Fabio:
     rol         = "Ingeniero de Datos"
     base        = "Analista de Datos"
-    stack       = ["Python", "SQL", "Airflow", "dbt", "Microsoft Fabric", "n8n", "Power BI"]
+    stack       = ["Python", "SQL", "Airflow", "PySpark", "Databricks", "dbt", "Microsoft Fabric", "n8n", "Power BI"]
     enfoque     = "del dato crudo al pipeline y a la decisión"
     aprendiendo = "Microsoft Fabric (DP-700)"
 ```
@@ -57,6 +57,8 @@ class Fabio:
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge)
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
