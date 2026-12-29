@@ -36,9 +36,9 @@ class Fabio:
 
 ### 🚀 Proyectos destacados
 
+- **[Contratos que cambian](https://github.com/Fabio-data/contratos-que-cambian)**: guarda cada día los cambios de los contratos públicos de Antioquia en SECOP II. PySpark, Databricks, Delta Lake y GitHub Actions.
 - **[Un homicidio, tres cifras](https://github.com/Fabio-data/un-homicidio-tres-cifras)**: concilia los homicidios de Colombia según MinDefensa, Medicina Legal y la Fiscalía, y muestra dónde no cuadran. Airflow, dbt, DuckDB y GitHub Actions.
 - **[Observatorio de datos abiertos](https://github.com/Fabio-data/observatorio-datos-abiertos)**: revisa cada día los conjuntos de datos.gov.co y detecta cuáles están atrasados o cambiaron de columnas. Python, DuckDB, dbt y GitHub Actions.
-- **[Contratos que cambian](https://github.com/Fabio-data/contratos-que-cambian)**: guarda cada día los cambios de los contratos públicos de Antioquia en SECOP II. PySpark, Databricks, Delta Lake y GitHub Actions.
 - **[Modelo de desistimiento de crédito](https://github.com/Fabio-data/Modelo-Desistimiento-de-clientes)**: predice qué clientes abandonan su solicitud de crédito. LightGBM, Streamlit y CI.
 
 ---
